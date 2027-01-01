@@ -1,0 +1,35 @@
+# Python / tooling
+__pycache__/
+*.py[cod]
+.venv/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# Secrets: only .env.example is committed
+.env
+.env.*
+!.env.example
+
+# Personal Claude Code settings and instructions
+.claude/settings.local.json
+CLAUDE.local.md
+
+# Worktrees Claude Code creates (`claude -w <name>`)
+.claude/worktrees/
+
+# Runtime data
+/data/
+
+# factory: task files and worker logs; released private aggregates
+/.factory/
+/inbox/
+
+# graft's local graph cache — regenerable, not committed (run `graft build`).
+graft/
